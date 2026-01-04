@@ -1,0 +1,33 @@
+ const burger = document.getElementById('burger');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const closeMenu = document.getElementById('close-menu');
+
+  burger.addEventListener('click', () => {
+    mobileMenu.classList.remove('-translate-x-full');
+  });
+
+  closeMenu.addEventListener('click', () => {
+    mobileMenu.classList.add('-translate-x-full');
+  });
+
+
+
+
+  const loginBtn = document.getElementById("loginBtn")
+const signupModal = document.getElementById("signupModal")
+
+loginBtn.addEventListener("click", () => {
+  signupModal.classList.remove("hidden")
+})
+
+signupModal.addEventListener("click", (e) => {
+  if (e.target === signupModal) {
+    signupModal.classList.add("hidden")
+  }
+})
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") {
+    signupModal.classList.add("hidden")
+  }
+})

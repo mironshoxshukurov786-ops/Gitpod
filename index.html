@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navigation</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-white">
+    <header
+      class="flex flex-col sm:flex-row sm:justify-between sm:items-center max-w-[1440px] mx-auto px-4 sm:px-10 py-4 relative"
+    >
+      <div class="flex justify-between items-center w-full sm:w-auto">
+        <img src="./imgs/Frame (34).png" alt="Logo" class="h-8 w-auto" />
+        <button id="burger" class="sm:hidden text-gray-900 text-2xl">
+          &#9776;
+        </button>
+      </div>
+
+      <nav>
+        <ul
+          class="hidden sm:flex flex-wrap gap-4 sm:gap-[48px] items-center text-[#12110f] mt-4 sm:mt-0"
+        >
+          <li
+            class="cursor-pointer font-['Roboto'] font-normal text-[16px] leading-[24px] hover:opacity-70 transition-opacity"
+          >
+            Features
+          </li>
+          <li
+            class="cursor-pointer font-['Roboto'] font-normal text-[16px] leading-[24px] hover:opacity-70 transition-opacity"
+          >
+            Pricing
+          </li>
+          <li
+            class="cursor-pointer font-['Roboto'] font-normal text-[16px] leading-[24px] hover:opacity-70 transition-opacity"
+          >
+            Blog
+          </li>
+          <li
+            class="cursor-pointer font-['Roboto'] font-normal text-[16px] leading-[24px] hover:opacity-70 transition-opacity"
+          >
+            Docs
+          </li>
+          <li
+            class="cursor-pointer font-['Roboto'] font-normal text-[16px] leading-[24px] hover:opacity-70 transition-opacity"
+          >
+            Changelog
+          </li>
+          <li
+            class="cursor-pointer font-['Roboto'] font-normal text-[16px] leading-[24px] hover:opacity-70 transition-opacity flex items-center gap-2"
+          >
+            We're hiring
+            <span
+              class="bg-blue-100 text-blue-600 text-[10px] px-1.5 py-0.5 rounded-full font-bold uppercase tracking-tighter"
+              >New</span
+            >
+          </li>
+        </ul>
+      </nav>
+
+      <div class="mt-4 sm:mt-0">
+        <button
+          id="loginBtn"
+          class="bg-[#12110f] text-white px-8 py-2.5 rounded-full font-['Roboto'] font-medium text-[16px] transition-all hover:bg-black/90 active:scale-95 cursor-pointer"
+        >
+          Login
+        </button>
+      </div>
+
+
+      <div
+  id="signupModal"
+  class="hidden fixed inset-0 bg-black/70 flex items-center justify-center z-50"
+>
+  <form id="signupForm" class="relative py-3 sm:max-w-xl sm:mx-auto">
+    <div
+      class="relative px-4 py-10 bg-black mx-8 md:mx-0 shadow rounded-3xl sm:p-10"
+    >
+      <div class="max-w-md mx-auto text-white">
+
+        <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div>
+            <label class="font-semibold text-sm text-gray-400 pb-1 block" for="fullname">
+              Full Name
+            </label>
+            <input
+              id="fullname"
+              class="border rounded-lg px-3 py-2 mt-1 mb-5 text-sm w-full bg-gray-800 text-white"
+              type="text"
+            />
+          </div>
+
+          <div>
+            <label class="font-semibold text-sm text-gray-400 pb-1 block" for="email">
+              Email
+            </label>
+            <input
+              id="email"
+              class="border rounded-lg px-3 py-2 mt-1 mb-5 text-sm w-full bg-gray-800 text-white"
+              type="email"
+            />
+          </div>
+
+          <div>
+            <label class="font-semibold text-sm text-gray-400 pb-1 block" for="username">
+              Username
+            </label>
+            <input
+              id="username"
+              class="border rounded-lg px-3 py-2 mt-1 mb-5 text-sm w-full bg-gray-800 text-white"
+              type="text"
+            />
+          </div>
+
+          <div>
+            <label class="font-semibold text-sm text-gray-400 pb-1 block" for="password">
+              Password
+            </label>
+            <input
+              id="password"
+              class="border rounded-lg px-3 py-2 mt-1 mb-5 text-sm w-full bg-gray-800 text-white"
+              type="password"
+            />
+          </div>
+        </div>
+
+        <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div>
+            <label class="font-semibold text-sm text-gray-400 pb-1 block" for="dob">
+              Date of Birth
+            </label>
+            <input
+              id="dob"
+              class="border rounded-lg px-3 py-2 mt-1 mb-5 text-sm w-full bg-gray-800 text-white"
+              type="date"
+            />
+          </div>
+
+          <div>
+            <label class="font-semibold text-sm text-gray-400 pb-1 block" for="gender">
+              Gender
+            </label>
+            <select
+              id="gender"
+              class="border rounded-lg px-3 py-2 mt-1 mb-5 text-sm w-full bg-gray-800 text-white"
+            >
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="flex justify-center items-center">
+          <div>
+            <button
+              type="   loginBtn"
+              class="flex items-center justify-center py-2 px-20 bg-white text-gray-700 w-full rounded-lg"
+            >
+              <span class="ml-2">Sign up with Google</span>
+            </button>
+
+            <button
+              type="button"
+              class="flex items-center justify-center py-2 px-20 bg-white text-gray-700 w-full rounded-lg mt-4"
+            >
+              <span class="ml-2">Sign up with Apple</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="mt-5">
+          <button
+            type="submit"
+            class="py-2 px-4 bg-blue-600 text-white w-full rounded-lg"
+          >
+            Sign up
+          </button>
+        </div>
+
+        <div class="flex items-center justify-between mt-4">
+          <span class="w-1/5 border-b border-gray-600"></span>
+          <a class="text-xs text-gray-500 uppercase hover:underline" href="#">
+            have an account? Log in
+          </a>
+          <span class="w-1/5 border-b border-gray-600"></span>
+        </div>
+
+      </div>
+    </div>
+  </form>
+</div>
+
+
+      <div
+        id="mobile-menu"
+        class="fixed top-0 left-0 w-64 h-full bg-white shadow-lg transform -translate-x-full transition-transform duration-300 z-50 sm:hidden"
+      >
+        <div class="flex justify-end p-4">
+          <button id="close-menu" class="text-2xl">&times;</button>
+        </div>
+        <ul class="flex flex-col gap-6 p-4 text-[#12110f]">
+          <li
+            class="cursor-pointer font-['Roboto'] font-normal text-[16px] hover:opacity-70 transition-opacity"
+          >
+            Features
+          </li>
+          <li
+            class="cursor-pointer font-['Roboto'] font-normal text-[16px] hover:opacity-70 transition-opacity"
+          >
+            Pricing
+          </li>
+          <li
+            class="cursor-pointer font-['Roboto'] font-normal text-[16px] hover:opacity-70 transition-opacity"
+          >
+            Blog
+          </li>
+          <li
+            class="cursor-pointer font-['Roboto'] font-normal text-[16px] hover:opacity-70 transition-opacity"
+          >
+            Docs
+          </li>
+          <li
+            class="cursor-pointer font-['Roboto'] font-normal text-[16px] hover:opacity-70 transition-opacity"
+          >
+            Changelog
+          </li>
+          <li
+            class="cursor-pointer font-['Roboto'] font-normal text-[16px] hover:opacity-70 transition-opacity flex items-center gap-2"
+          >
+            We're hiring
+            <span
+              class="bg-blue-100 text-blue-600 text-[10px] px-1.5 py-0.5 rounded-full font-bold uppercase tracking-tighter"
+              >New</span
+            >
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <main class="main">
+      <section
+        class="max-w-[1310px] mx-auto mt-[32px] px-4 sm:px-[65px] grid grid-cols-1 md:grid-cols-2 gap-8 items-center min-h-[672px]"
+      >
+        <div class="flex flex-col">
+          <h1
+            class="font-['Roboto'] max-w-[560px] font-bold text-[48px] sm:text-[80px] leading-[56px] sm:leading-[88px] tracking-tight text-[#12110f]"
+          >
+            Always Ready to Code.
+          </h1>
+          <p
+            class="font-['Roboto'] max-w-[450px] mt-8 sm:mt-[32px] font-normal text-[18px] sm:text-[23px] leading-[28px] sm:leading-[31.92px] text-[#12110f]/80"
+          >
+            Spin up fresh, automated dev environments for each task, in the
+            cloud, in seconds.
+          </p>
+          <div
+            class="mt-6 sm:mt-[48px] flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-[24px]"
+          >
+            <button
+              class="bg-[#FFAE33] text-[#12110f] px-8 sm:px-10 py-3 sm:py-4 rounded-xl font-['Roboto'] font-bold text-[16px] sm:text-[18px] transition-all hover:brightness-110 active:scale-95 cursor-pointer shadow-sm"
+            >
+              Try Now
+            </button>
+            <p
+              class="max-w-[180px] text-sm leading-tight text-gray-500 font-['Roboto'] mt-2 sm:mt-0"
+            >
+              Open a workspace.<br />Start from any Git context.
+            </p>
+          </div>
+          <img
+            src="./imgs/Frame (40).png"
+            alt="Integrations"
+            class="mt-6 sm:mt-[30px] w-full sm:w-fit"
+          />
+        </div>
+        <div class="relative flex justify-center">
+          <img src="./imgs/Frame (38).png" alt="" class="w-full sm:w-auto" />
+        </div>
+      </section>
+
+      <section
+        class="mt-12 sm:mt-24 mb-12 sm:mb-32 flex flex-col items-center text-center px-4"
+      >
+        <h2
+          class="font-['Roboto'] text-[24px] sm:text-[32px] font-bold text-[#12110f]"
+        >
+          Select project,
+        </h2>
+        <p
+          class="font-['Roboto'] text-[20px] sm:text-[32px] font-normal text-gray-400 line-through decoration-gray-400 max-w-2xl leading-snug mt-2 sm:mt-4"
+        >
+          check dependencies, checkout branch, view readme.txt, install tools,
+          run build, run test,
+        </p>
+        <h2
+          class="font-['Roboto'] text-[24px] sm:text-[32px] font-bold text-[#12110f] mt-2 sm:mt-4"
+        >
+          start coding.
+        </h2>
+      </section>
+
+      <section
+        class="max-w-[1310px] mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-center mb-12 sm:mb-32"
+      >
+        <div class="flex-1">
+          <h2
+            class="font-['Roboto'] font-bold text-[28px] sm:text-[32px] leading-[36px] sm:leading-[40px] text-[#12110f]"
+          >
+            Think CI/CD for dev environments
+          </h2>
+          <p
+            class="mt-3 text-[16px] sm:text-[18px] leading-[28px] sm:leading-[32px] text-[#12100CB2]"
+          >
+            We invented prebuilds so application code, configuration and
+            infrastructure can all be stored as machine-executable code in your
+            git repositories and applied to dev environments automatically and
+            continuously.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 sm:gap-6 mt-6 sm:mt-8">
+            <button
+              class="bg-[#FFB020] text-black font-['Roboto'] font-medium text-[16px] sm:text-[18px] px-6 sm:px-10 py-3 sm:py-4 rounded-full shadow-sm hover:opacity-90 active:scale-95 transition-all"
+            >
+              More on prebuilds
+            </button>
+            <button
+              class="bg-[#FFB3B3] text-black font-['Roboto'] font-medium text-[16px] sm:text-[18px] px-6 sm:px-10 py-3 sm:py-4 rounded-full shadow-sm hover:opacity-90 active:scale-95 transition-all"
+            >
+              Documentation
+            </button>
+          </div>
+        </div>
+        <div class="flex-1 flex justify-center md:justify-end mt-6 md:mt-0">
+          <img
+            src="./imgs/Frame (41).png"
+            alt=""
+            class="max-h-[300px] md:max-h-[380px]"
+          />
+        </div>
+      </section>
+
+      <section
+        class="max-w-[1310px] mx-auto px-4 sm:px-6 flex flex-col items-center mb-32"
+      >
+        <h2
+          class="font-['Roboto'] font-bold text-[28px] sm:text-[32px] text-center leading-[36px] sm:leading-[40px] text-[#12110f]"
+        >
+          Remote-first. Secure by design.
+        </h2>
+        <img
+          src="./imgs/Rectangle (10).png"
+          alt=""
+          class="mt-6 sm:mt-[50px] w-full sm:w-auto ml-0 sm:ml-[50px]"
+        />
+        <p
+          class="max-w-full sm:max-w-[877px] text-center mt-4 sm:mt-[50px] text-[#12100CB2]"
+        >
+          You no longer need an over-powered laptop to code, Gitpod works just
+          as smoothly on a Chromebook or iPad. All you need is a browser. Gitpod
+          centralizes all source code and never stores it on insecure machines
+          and networks.
+        </p>
+        <div
+          class="flex flex-wrap justify-center sm:justify-start gap-4 sm:gap-10 mt-4 sm:mt-[50px]"
+        >
+          <img src="./imgs/Frame (42).png" alt="" />
+          <img src="./imgs/Frame (43).png" alt="" />
+        </div>
+      </section>
+
+      <section class="max-w-[1310px] mx-auto px-4 sm:px-6 mb-24">
+        <h2
+          class="font-['Roboto'] font-bold text-[28px] sm:text-[32px] text-center pt-12 sm:pt-[277px] text-[#12110f]"
+        >
+          Used by 400,000+ developers.
+        </h2>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-[50px] mt-8">
+          <div
+            class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100"
+          >
+            <p class="text-gray-700 text-base leading-relaxed mb-6">
+              GitPod is incredibly cool.<br /><br />In my opinion, this is a big
+              step in open source software contribution. I'm excited to see
+              where we go from here.
+            </p>
+            <div class="flex items-center gap-4">
+              <img
+                src="./imgs/Rectangle (11).png"
+                alt="Ben Halpern"
+                class="w-12 h-12 rounded-full object-cover"
+              />
+              <div>
+                <p class="font-semibold text-gray-900">Ben Halpern</p>
+                <p class="text-sm text-gray-500">
+                  Creator and Co-founder @forem and @ThePracticalDev
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100"
+          >
+            <p class="text-gray-700 text-base leading-relaxed mb-6">
+              Let's say we were overwhelmed how smooth @gitpod workspaces
+              creation & own Docker image for workspaces worked.<br /><br />Plus,
+              installing @code extensions from the store and integrating @gitlab
+              CI. That blew my mind entirely, and that is hard ;)
+            </p>
+            <div class="flex items-center gap-4">
+              <img
+                src="./imgs/Rectangle (12).png"
+                alt="Michael Friedrich"
+                class="w-12 h-12 rounded-full object-cover"
+              />
+              <div>
+                <p class="font-semibold text-gray-900">Michael Friedrich</p>
+                <p class="text-sm text-gray-500">
+                  Developer Evangelist @forem and @ThePracticalDev
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100"
+          >
+            <p class="text-gray-700 text-base leading-relaxed mb-6">
+              Let's say we were overwhelmed how smooth @gitpod workspaces
+              creation & own Docker image for workspaces worked.<br /><br />Plus,
+              installing @code extensions from the store and integrating @gitlab
+              CI. That blew my mind entirely, and that is hard ;)
+            </p>
+            <div class="flex items-center gap-4">
+              <img
+                src="./imgs/Rectangle (13).png"
+                alt="Julius Volz"
+                class="w-12 h-12 rounded-full object-cover"
+              />
+              <div>
+                <p class="font-semibold text-gray-900">Julius Volz</p>
+                <p class="text-sm text-gray-500">Creator @PrometheusIO</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <img
+          src="./imgs/Frame (45).png"
+          alt=""
+          class="w-full sm:w-auto mt-6 sm:mt-0"
+        />
+      </section>
+    </main>
+  <footer
+  class="footer grid grid-cols-1 max-w-[1440px] sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-[170px] justify-center mx-auto px-6 py-12"
+>
+  <ul class="space-y-2 text-center sm:text-left">
+    <h3 class="font-bold mb-2">Gitpod</h3>
+    <li>Home</li>
+    <li>Features</li>
+    <li>Changelog</li>
+    <li>Self-Hosted</li>
+    <li>Gitpod vs GitHub</li>
+    <li>Codespaces</li>
+    <li></li>
+    <li>Status</li>
+  </ul>
+
+  <ul class="space-y-2 text-center sm:text-left">
+    <h3 class="font-bold mb-2">Developer</h3>
+    <li>Getting started</li>
+    <li>Screencasts</li>
+    <li>Blog</li>
+    <li>Documentation</li>
+    <li>Report a bug</li>
+    <li>Community</li>
+    <li>Status</li>
+  </ul>
+
+  <ul class="space-y-2 text-center sm:text-left">
+    <h3 class="font-bold mb-2">Company</h3>
+    <li>About</li>
+    <li>Careers</li>
+    <li>Contact</li>
+    <li>Media Kit</li>
+  </ul>
+
+  <ul class="space-y-2 text-center sm:text-left">
+    <h3 class="font-bold mb-2">Legal</h3>
+    <li>Imprint</li>
+    <li>Terms of Service</li>
+    <li>Privacy Policy</li>
+  </ul>
+</footer>
+
+<div
+  class="max-w-[1440px] mx-auto grid grid-cols-1 sm:grid-cols-2 gap-4 items-center bg-[#ECE7E5] px-6 py-4"
+>
+  <p class="text-sm sm:text-base text-center sm:text-left">
+    This website uses cookies to enhance the user experience. Read
+    our,privacy policy,for more info.
+  </p>
+
+  <div class="flex justify-center sm:justify-end">
+    <button
+      class="px-6 sm:px-8 py-2.5 bg-white border border-gray-200 text-gray-600 text-base sm:text-xl rounded-full shadow-sm hover:bg-gray-50 transition-colors"
+    >
+      Accept Cookies
+    </button>
+  </div>
+</div>
+
+    <script src="./javascript/app.js"></script>
+  </body>
+</html>
