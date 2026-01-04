@@ -70,26 +70,25 @@
           Login
         </button>
       </div>
-
-
-      <div
+<div
   id="signupModal"
-  class="hidden fixed inset-0 bg-black/70 flex items-center justify-center z-50"
+  class="hidden fixed inset-0 bg-black/70 flex items-center justify-center z-50 px-4"
 >
-  <form id="signupForm" class="relative py-3 sm:max-w-xl sm:mx-auto">
-    <div
-      class="relative px-4 py-10 bg-black mx-8 md:mx-0 shadow rounded-3xl sm:p-10"
-    >
+  <form
+    id="signupForm"
+    class="relative w-full max-w-md mx-auto sm:max-w-xl sm:mx-auto"
+  >
+    <div class="relative px-4 py-10 bg-black shadow rounded-3xl sm:p-10">
       <div class="max-w-md mx-auto text-white">
 
-        <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-5">
+        <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
           <div>
             <label class="font-semibold text-sm text-gray-400 pb-1 block" for="fullname">
               Full Name
             </label>
             <input
               id="fullname"
-              class="border rounded-lg px-3 py-2 mt-1 mb-5 text-sm w-full bg-gray-800 text-white"
+              class="border rounded-lg px-3 py-2 mt-1 mb-4 sm:mb-5 text-sm w-full bg-gray-800 text-white"
               type="text"
             />
           </div>
@@ -100,7 +99,7 @@
             </label>
             <input
               id="email"
-              class="border rounded-lg px-3 py-2 mt-1 mb-5 text-sm w-full bg-gray-800 text-white"
+              class="border rounded-lg px-3 py-2 mt-1 mb-4 sm:mb-5 text-sm w-full bg-gray-800 text-white"
               type="email"
             />
           </div>
@@ -111,7 +110,7 @@
             </label>
             <input
               id="username"
-              class="border rounded-lg px-3 py-2 mt-1 mb-5 text-sm w-full bg-gray-800 text-white"
+              class="border rounded-lg px-3 py-2 mt-1 mb-4 sm:mb-5 text-sm w-full bg-gray-800 text-white"
               type="text"
             />
           </div>
@@ -122,20 +121,20 @@
             </label>
             <input
               id="password"
-              class="border rounded-lg px-3 py-2 mt-1 mb-5 text-sm w-full bg-gray-800 text-white"
+              class="border rounded-lg px-3 py-2 mt-1 mb-4 sm:mb-5 text-sm w-full bg-gray-800 text-white"
               type="password"
             />
           </div>
         </div>
 
-        <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-5">
+        <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
           <div>
             <label class="font-semibold text-sm text-gray-400 pb-1 block" for="dob">
               Date of Birth
             </label>
             <input
               id="dob"
-              class="border rounded-lg px-3 py-2 mt-1 mb-5 text-sm w-full bg-gray-800 text-white"
+              class="border rounded-lg px-3 py-2 mt-1 mb-4 sm:mb-5 text-sm w-full bg-gray-800 text-white"
               type="date"
             />
           </div>
@@ -146,7 +145,7 @@
             </label>
             <select
               id="gender"
-              class="border rounded-lg px-3 py-2 mt-1 mb-5 text-sm w-full bg-gray-800 text-white"
+              class="border rounded-lg px-3 py-2 mt-1 mb-4 sm:mb-5 text-sm w-full bg-gray-800 text-white"
             >
               <option value="male">Male</option>
               <option value="female">Female</option>
@@ -155,22 +154,20 @@
           </div>
         </div>
 
-        <div class="flex justify-center items-center">
-          <div>
-            <button
-              type="   loginBtn"
-              class="flex items-center justify-center py-2 px-20 bg-white text-gray-700 w-full rounded-lg"
-            >
-              <span class="ml-2">Sign up with Google</span>
-            </button>
+        <div class="flex flex-col sm:flex-row justify-center items-center gap-3 sm:gap-4 mt-3">
+          <button
+            type="button"
+            class="flex items-center justify-center py-2 w-full sm:w-auto px-6 bg-white text-gray-700 rounded-lg"
+          >
+            <span class="ml-2">Sign up with Google</span>
+          </button>
 
-            <button
-              type="button"
-              class="flex items-center justify-center py-2 px-20 bg-white text-gray-700 w-full rounded-lg mt-4"
-            >
-              <span class="ml-2">Sign up with Apple</span>
-            </button>
-          </div>
+          <button
+            type="button"
+            class="flex items-center justify-center py-2 w-full sm:w-auto px-6 bg-white text-gray-700 rounded-lg"
+          >
+            <span class="ml-2">Sign up with Apple</span>
+          </button>
         </div>
 
         <div class="mt-5">
@@ -194,7 +191,6 @@
     </div>
   </form>
 </div>
-
 
       <div
         id="mobile-menu"
@@ -453,64 +449,64 @@
         />
       </section>
     </main>
-  <footer
-  class="footer grid grid-cols-1 max-w-[1440px] sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-[170px] justify-center mx-auto px-6 py-12"
->
-  <ul class="space-y-2 text-center sm:text-left">
-    <h3 class="font-bold mb-2">Gitpod</h3>
-    <li>Home</li>
-    <li>Features</li>
-    <li>Changelog</li>
-    <li>Self-Hosted</li>
-    <li>Gitpod vs GitHub</li>
-    <li>Codespaces</li>
-    <li></li>
-    <li>Status</li>
-  </ul>
-
-  <ul class="space-y-2 text-center sm:text-left">
-    <h3 class="font-bold mb-2">Developer</h3>
-    <li>Getting started</li>
-    <li>Screencasts</li>
-    <li>Blog</li>
-    <li>Documentation</li>
-    <li>Report a bug</li>
-    <li>Community</li>
-    <li>Status</li>
-  </ul>
-
-  <ul class="space-y-2 text-center sm:text-left">
-    <h3 class="font-bold mb-2">Company</h3>
-    <li>About</li>
-    <li>Careers</li>
-    <li>Contact</li>
-    <li>Media Kit</li>
-  </ul>
-
-  <ul class="space-y-2 text-center sm:text-left">
-    <h3 class="font-bold mb-2">Legal</h3>
-    <li>Imprint</li>
-    <li>Terms of Service</li>
-    <li>Privacy Policy</li>
-  </ul>
-</footer>
-
-<div
-  class="max-w-[1440px] mx-auto grid grid-cols-1 sm:grid-cols-2 gap-4 items-center bg-[#ECE7E5] px-6 py-4"
->
-  <p class="text-sm sm:text-base text-center sm:text-left">
-    This website uses cookies to enhance the user experience. Read
-    our,privacy policy,for more info.
-  </p>
-
-  <div class="flex justify-center sm:justify-end">
-    <button
-      class="px-6 sm:px-8 py-2.5 bg-white border border-gray-200 text-gray-600 text-base sm:text-xl rounded-full shadow-sm hover:bg-gray-50 transition-colors"
+    <footer
+      class="footer grid grid-cols-1 max-w-[1440px] sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-[170px] justify-center mx-auto px-6 py-12"
     >
-      Accept Cookies
-    </button>
-  </div>
-</div>
+      <ul class="space-y-2 text-center sm:text-left">
+        <h3 class="font-bold mb-2">Gitpod</h3>
+        <li>Home</li>
+        <li>Features</li>
+        <li>Changelog</li>
+        <li>Self-Hosted</li>
+        <li>Gitpod vs GitHub</li>
+        <li>Codespaces</li>
+        <li></li>
+        <li>Status</li>
+      </ul>
+
+      <ul class="space-y-2 text-center sm:text-left">
+        <h3 class="font-bold mb-2">Developer</h3>
+        <li>Getting started</li>
+        <li>Screencasts</li>
+        <li>Blog</li>
+        <li>Documentation</li>
+        <li>Report a bug</li>
+        <li>Community</li>
+        <li>Status</li>
+      </ul>
+
+      <ul class="space-y-2 text-center sm:text-left">
+        <h3 class="font-bold mb-2">Company</h3>
+        <li>About</li>
+        <li>Careers</li>
+        <li>Contact</li>
+        <li>Media Kit</li>
+      </ul>
+
+      <ul class="space-y-2 text-center sm:text-left">
+        <h3 class="font-bold mb-2">Legal</h3>
+        <li>Imprint</li>
+        <li>Terms of Service</li>
+        <li>Privacy Policy</li>
+      </ul>
+    </footer>
+
+    <div
+      class="max-w-[1440px] mx-auto grid grid-cols-1 sm:grid-cols-2 gap-4 items-center bg-[#ECE7E5] px-6 py-4"
+    >
+      <p class="text-sm sm:text-base text-center sm:text-left">
+        This website uses cookies to enhance the user experience. Read
+        our,privacy policy,for more info.
+      </p>
+
+      <div class="flex justify-center sm:justify-end">
+        <button
+          class="px-6 sm:px-8 py-2.5 bg-white border border-gray-200 text-gray-600 text-base sm:text-xl rounded-full shadow-sm hover:bg-gray-50 transition-colors"
+        >
+          Accept Cookies
+        </button>
+      </div>
+    </div>
 
     <script src="./javascript/app.js"></script>
   </body>
